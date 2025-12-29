@@ -1,0 +1,17 @@
+{% extends 'Student/base.html' %}
+
+{% block content %}
+<center>
+    <h1>Hi Suraj, Welcome to LMS</h1>
+    <a href="{% url 'course_details'%}" class="text-white">
+    <div class="card mt-5" style="width: 18rem;" >
+  <div class="card-body">
+    <h5 class="card-title">Course Details</h5>
+    <h6 class="card-subtitle">
+        Python|Java|Php
+    </h6>
+  </div>
+</div>
+</a>
+</center>
+{% endblock %}

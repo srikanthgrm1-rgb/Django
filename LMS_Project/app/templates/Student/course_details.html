@@ -1,0 +1,78 @@
+{%extends 'Student/base.html'%}
+
+{%block content%}
+<div class="row container-fluid">
+    <div class="col-4">
+        <div class="bg-dark p-5 " style="width: 100%; height: 100vh;" >
+            <div class="accordion accordion-flush border border: 2px;" id="accordionFlushExample">
+  <div class="accordion-item bg-dark text-white">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed text-white bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        FRONTEND
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        <ul class="list-group list-group-flush">
+    <li class="list-group-item text-white bg-dark">HTML</li>
+    <li class="list-group-item text-white bg-dark">CSS</li>
+    <li class="list-group-item text-white bg-dark">JavaScript</li>
+  </ul>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item bg-dark text-white">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        BACKEND
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        <ul class="list-group list-group-flush">
+    <li class="list-group-item text-white bg-dark">PYTHON</li>
+    <li class="list-group-item text-white bg-dark">DJANGO</li>
+    <li class="list-group-item text-white bg-dark">JAVA</li>
+  </ul>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+<div class="col-8 mt-2">
+  <center><b><h4><u>Course Topics</u></h4></b></center>
+  <div data-bs-toggle="modal" data-bs-target="#staticBackdrop" class="border border-2 rounded rounded-3 bg-light p-3 text-center mb-3">
+    <h6><b>HTML Intro</b></h6>
+  </div>
+  <div data-bs-toggle="modal" data-bs-target="#staticBackdrop" class="border border-2 rounded rounded-3 bg-light p-3 text-center mb-3">
+    <h6><b>HTML Tags</b></h6>
+  </div>
+  <div ata-bs-toggle="modal" data-bs-target="#staticBackdrop" class="border border-2 rounded rounded-3 bg-light p-3 text-center mb-3">
+    <h6><b>HTML Forms</b></h6>
+  </div>
+
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel">HTML INTRO</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/ts0mU1_fQVA?si=vYgX9FSWCuVRj31n" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+{%endblock%}
